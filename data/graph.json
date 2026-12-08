@@ -67,8 +67,8 @@
     "cert:aws-ccp": {
       "type": "certification",
       "title": "AWS Certified Cloud Architect – Practitioner",
-      "ref": "AWS CCP",
-      "description": "Validates foundational knowledge of AWS cloud services, architecture principles, security, and cost optimisation strategies.",
+      "ref": "AWS CCP (CLF-C02)",
+      "description": "Validates foundational knowledge across 4 AWS Cloud Practitioner (CLF-C02) domains: Cloud Concepts (24%), Security & Compliance (30%), Cloud Technology & Services (34%), and Billing, Pricing & Support (12%) — spanning the Well-Architected Framework, Shared Responsibility Model, IAM, VPC, EC2, Lambda, S3, RDS, DynamoDB, and Cost Management.",
       "issuer": "Amazon Web Services",
       "year": "2024",
       "verify_url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/69df09101a284277a22a1b1a4bc3626c"
@@ -107,6 +107,26 @@
       "type": "domain",
       "title": "Domain 5: Security, Compliance, and Governance",
       "description": "AWS Shared Responsibility Model for AI workloads, Least-Privilege Access (IAM), Encryption at Rest & in Transit (KMS), Private Networking, Data Privacy, Data Leakage Prevention, Data Residency & Retention, Data Lineage, Data Cataloging, and Source Citation — enforced and monitored with AWS IAM, KMS, S3, EC2, Lambda, CloudWatch, CloudTrail, and Bedrock Guardrails."
+    },
+    "domain:cloud-concepts": {
+      "type": "domain",
+      "title": "Domain 1: Cloud Concepts (24%)",
+      "description": "Benefits of the AWS Cloud (variable vs. fixed expense, economies of scale, capacity elasticity, agility, high availability, fault tolerance, global reach), AWS Well-Architected Framework (Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability), AWS Cloud Adoption Framework (6 perspectives), 7 Rs migration strategies, and Cloud Economics (CapEx vs. OpEx, BYOL vs. license-included, rightsizing, automation)."
+    },
+    "domain:cloud-security-compliance": {
+      "type": "domain",
+      "title": "Domain 2: Security and Compliance (30%)",
+      "description": "AWS Shared Responsibility Model (Security of vs. in the Cloud across EC2, RDS, Lambda, S3), encryption at rest & in transit (KMS, ACM), auditing & compliance (AWS Artifact, CloudTrail, AWS Config), governance (AWS Organizations, SCPs), AWS IAM (Users, Groups, Roles, Policies, Least Privilege, Root MFA, IAM Identity Center), and threat protection (GuardDuty, Inspector, Macie, Shield, WAF, Firewall Manager, Security Hub, Trusted Advisor)."
+    },
+    "domain:cloud-tech-services": {
+      "type": "domain",
+      "title": "Domain 3: Cloud Technology and Services (34%)",
+      "description": "Console/CLI/SDK/API & IaC (CloudFormation), CloudWatch observability, AWS Global Infrastructure (Regions, AZs, Edge Locations, Local Zones, Outposts, Wavelength), Compute (EC2, ECS, EKS, Fargate, Lambda, Elastic Beanstalk, Lightsail, Auto Scaling, ELB), Databases (RDS, Aurora, DynamoDB, ElastiCache, DocumentDB, Redshift, DMS), Networking (VPC, Subnets, Route Tables, IGW, NAT, Security Groups vs. NACLs, Route 53, CloudFront, VPN, Direct Connect, Transit Gateway), Storage (S3 tiers, EBS, EFS, FSx, Storage Gateway, Backup, Snow Family), and AI/ML, Analytics & Messaging (SageMaker AI, Bedrock, Lex, Polly, Rekognition, Comprehend, Kendra, Athena, Kinesis, Glue, QuickSight, EMR, SQS, SNS, EventBridge)."
+    },
+    "domain:cloud-billing-support": {
+      "type": "domain",
+      "title": "Domain 4: Billing, Pricing, and Support (12%)",
+      "description": "AWS Pricing Models (On-Demand, Savings Plans, Standard/Convertible Reserved Instances, Spot Instances, Dedicated Hosts, AWS Free Tier, compute/storage/data-transfer drivers), Billing & Cost Management (AWS Organizations Consolidated Billing, Cost Explorer, Budgets, Pricing Calculator, CUR, Cost Allocation Tags, Billing Conductor), and Support Plans & resources (Basic, Developer, Business, Enterprise On-Ramp, Enterprise, Health Dashboard, Knowledge Center, re:Post, APN, Professional Services)."
     },
 
     "skill:flutter": {
@@ -157,7 +177,7 @@
     "skill:cloud-arch": {
       "type": "skill",
       "title": "Cloud Architecture",
-      "description": "Designing scalable, cost-efficient cloud systems. Applied in home-lab self-hosting and validated by the AWS CCP certification."
+      "description": "Designing scalable, fault-tolerant systems using the AWS Well-Architected 6 Pillars, AWS CAF, 7 Rs migration strategies, Global Infrastructure (Regions, AZs, Edge Locations), CloudFormation, and CloudWatch — applied in home-lab self-hosting and validated by AWS CCP."
     },
     "skill:oss": {
       "type": "skill",
@@ -253,6 +273,31 @@
       "type": "skill",
       "title": "AWS Managed AI Services",
       "description": "Purpose-built AWS AI services and developer tooling covered by AWS Certified AI Practitioner: Amazon Rekognition, Comprehend, Lex, Transcribe, Polly, Strands Agents, Kiro, and Amazon Quick."
+    },
+    "skill:aws-security-iam": {
+      "type": "skill",
+      "title": "AWS Security & IAM",
+      "description": "AWS Shared Responsibility Model, IAM Least Privilege (Users, Groups, Roles, Policies, Identity Center, MFA), KMS & ACM encryption, CloudTrail, AWS Config, AWS Artifact, Organizations SCPs, GuardDuty, Inspector, Macie, Shield, WAF, and Security Hub."
+    },
+    "skill:aws-compute-serverless": {
+      "type": "skill",
+      "title": "AWS Compute & Serverless",
+      "description": "Compute and orchestration across Amazon EC2, EC2 Auto Scaling, Elastic Load Balancing (ELB), containers (ECS, EKS, Fargate), serverless (AWS Lambda), Elastic Beanstalk, and Lightsail — validated by AWS CCP."
+    },
+    "skill:aws-networking-storage": {
+      "type": "skill",
+      "title": "AWS Networking & Storage",
+      "description": "Amazon VPC (Subnets, Route Tables, IGW, NAT, Security Groups vs. NACLs), Route 53, CloudFront, VPN, Direct Connect, and Transit Gateway paired with S3 storage classes, EBS, EFS, FSx, Storage Gateway, AWS Backup, and Snow Family."
+    },
+    "skill:aws-databases-analytics": {
+      "type": "skill",
+      "title": "AWS Databases & Messaging",
+      "description": "Relational, NoSQL, warehousing, analytics, and event-driven messaging across RDS, Aurora, DynamoDB, ElastiCache, DocumentDB, Redshift, DMS, Athena, Kinesis, Glue, QuickSight, EMR, SQS, SNS, and EventBridge."
+    },
+    "skill:aws-cost-finops": {
+      "type": "skill",
+      "title": "AWS Billing & Cloud Economics",
+      "description": "CapEx vs. OpEx cloud economics, purchasing options (On-Demand, Savings Plans, Reserved, Spot, Dedicated Hosts, Free Tier), Cost Explorer, AWS Budgets, Pricing Calculator, CUR, Consolidated Billing, and AWS Support Plans."
     },
 
     "hobby:oss-contrib": {
@@ -381,6 +426,29 @@
     { "from": "project:medcare-ai",           "type": "uses",         "to": "skill:responsible-ai" },
     { "from": "project:galleryclassifier",    "type": "uses",         "to": "skill:computer-vision" },
     { "from": "project:galleryclassifier",    "type": "uses",         "to": "skill:fine-tuning-eval" },
-    { "from": "project:galleryclassifier",    "type": "uses",         "to": "skill:mlops-inference" }
+    { "from": "project:galleryclassifier",    "type": "uses",         "to": "skill:mlops-inference" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "domain:cloud-concepts" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "domain:cloud-security-compliance" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "domain:cloud-tech-services" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "domain:cloud-billing-support" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "skill:aws-security-iam" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "skill:aws-compute-serverless" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "skill:aws-networking-storage" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "skill:aws-databases-analytics" },
+    { "from": "cert:aws-ccp",                 "type": "validates",    "to": "skill:aws-cost-finops" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:aws-security-iam" },
+    { "from": "domain:cloud-concepts",        "type": "covers",       "to": "skill:cloud-arch" },
+    { "from": "domain:cloud-concepts",        "type": "covers",       "to": "skill:aws-cost-finops" },
+    { "from": "domain:cloud-security-compliance", "type": "covers",   "to": "skill:aws-security-iam" },
+    { "from": "domain:cloud-security-compliance", "type": "covers",   "to": "skill:cloud-arch" },
+    { "from": "domain:cloud-tech-services",   "type": "covers",       "to": "skill:aws-compute-serverless" },
+    { "from": "domain:cloud-tech-services",   "type": "covers",       "to": "skill:aws-networking-storage" },
+    { "from": "domain:cloud-tech-services",   "type": "covers",       "to": "skill:aws-databases-analytics" },
+    { "from": "domain:cloud-tech-services",   "type": "covers",       "to": "skill:cloud-arch" },
+    { "from": "domain:cloud-tech-services",   "type": "covers",       "to": "skill:amazon-bedrock" },
+    { "from": "domain:cloud-tech-services",   "type": "covers",       "to": "skill:amazon-sagemaker" },
+    { "from": "domain:cloud-tech-services",   "type": "covers",       "to": "skill:aws-ai-services" },
+    { "from": "domain:cloud-billing-support", "type": "covers",       "to": "skill:aws-cost-finops" },
+    { "from": "domain:ai-security-governance","type": "covers",       "to": "skill:aws-security-iam" }
   ]
 }
