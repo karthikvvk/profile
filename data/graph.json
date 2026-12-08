@@ -73,6 +73,41 @@
       "year": "2024",
       "verify_url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/69df09101a284277a22a1b1a4bc3626c"
     },
+    "cert:aws-aif": {
+      "type": "certification",
+      "title": "AWS Certified AI Practitioner",
+      "ref": "AWS AIF-C01",
+      "description": "Validates foundational proficiency across AI/ML fundamentals, Generative AI, Foundation Model applications (RAG, prompt engineering, fine-tuning), Responsible AI, and AI security, compliance, and governance across AWS services including Amazon Bedrock, SageMaker AI, Comprehend, Lex, Transcribe, Polly, and Rekognition.",
+      "issuer": "Amazon Web Services",
+      "year": "2026",
+      "verify_url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/56d7a22ab4fc46c0b3155e9affde9980"
+    },
+
+    "domain:ai-ml-fundamentals": {
+      "type": "domain",
+      "title": "Domain 1: Fundamentals of AI and ML",
+      "description": "AI, ML, Deep Learning, Neural Networks, Computer Vision, NLP, LLMs, Generative AI, and Agentic AI. Covers Supervised (Regression, Classification), Unsupervised (Clustering), and Reinforcement Learning; Labeled vs. Unlabeled and Structured vs. Unstructured data (Tabular, Time-Series, Image, Text); Batch, Real-Time, Asynchronous, and Serverless inference; ML Lifecycle & MLOps (Experimentation, Technical Debt, Production Readiness); Bias, Variance, Overfitting, Underfitting; evaluation metrics (Accuracy, Precision, Recall, F1, RMSE, AUC-ROC); and use cases (Fraud Detection, Forecasting, Recommendations, Speech Recognition, Knowledge Bases)."
+    },
+    "domain:genai-fundamentals": {
+      "type": "domain",
+      "title": "Domain 2: Fundamentals of Generative AI",
+      "description": "Tokens, Embeddings, Transformers, Foundation Models, and Context Engineering. Covers Agentic AI (Multi-Agent Communication, Memory Management, Tool Usage, Workflow Orchestration, Model Context Protocol / MCP), operational tradeoffs (Hallucinations, Non-Determinism, Latency, Token-Based Pricing), and business metrics (ROI, Conversion Rate, ARPU, CLV)."
+    },
+    "domain:fm-applications": {
+      "type": "domain",
+      "title": "Domain 3: Applications of Foundation Models",
+      "description": "Model Selection (Cost, Modality, Latency, Context Window), Inference Parameters (Temperature), Prompt Engineering (Zero-Shot, Few-Shot, Chain-of-Thought, System Prompts), Prompt Injection & Jailbreaking defense, Retrieval-Augmented Generation (RAG) & Vector Databases, Fine-Tuning & Continued Pre-Training, evaluation metrics (ROUGE, BLEU, BERTScore), and Human-in-the-Loop (HITL) evaluation with benchmark datasets."
+    },
+    "domain:responsible-ai": {
+      "type": "domain",
+      "title": "Domain 4: Guidelines for Responsible AI",
+      "description": "Responsible AI principles — Fairness, Bias Mitigation, Explainability, Transparency, Robustness, and Human Oversight — alongside Toxicity mitigation, Intellectual Property (IP) Risks, Sustainability, and dataset characteristics (Inclusivity, Diversity, Balanced Datasets)."
+    },
+    "domain:ai-security-governance": {
+      "type": "domain",
+      "title": "Domain 5: Security, Compliance, and Governance",
+      "description": "AWS Shared Responsibility Model for AI workloads, Least-Privilege Access (IAM), Encryption at Rest & in Transit (KMS), Private Networking, Data Privacy, Data Leakage Prevention, Data Residency & Retention, Data Lineage, Data Cataloging, and Source Citation — enforced and monitored with AWS IAM, KMS, S3, EC2, Lambda, CloudWatch, CloudTrail, and Bedrock Guardrails."
+    },
 
     "skill:flutter": {
       "type": "skill",
@@ -97,7 +132,7 @@
     "skill:rag": {
       "type": "skill",
       "title": "RAG (Retrieval-Augmented Generation)",
-      "description": "Technique combining document retrieval with generative LLMs to produce context-aware, grounded outputs."
+      "description": "Technique combining vector databases, embeddings, and document retrieval with generative LLMs to produce context-aware, source-cited outputs."
     },
     "skill:llm": {
       "type": "skill",
@@ -158,6 +193,66 @@
       "type": "skill",
       "title": "PyTorch",
       "description": "Open source machine learning framework. Used for training and fine-tuning deep learning models."
+    },
+    "skill:generative-ai": {
+      "type": "skill",
+      "title": "Generative AI",
+      "description": "Foundation Models, Transformers, Tokens, Embeddings, and Context Engineering — balancing hallucinations, non-determinism, latency, and token-based pricing tradeoffs."
+    },
+    "skill:prompt-engineering": {
+      "type": "skill",
+      "title": "Prompt Engineering",
+      "description": "Designing Zero-Shot, Few-Shot, Chain-of-Thought, and System Prompts, tuning inference parameters (Temperature), and defending against Prompt Injection and Jailbreaking."
+    },
+    "skill:agentic-ai": {
+      "type": "skill",
+      "title": "Agentic AI",
+      "description": "Multi-agent communication, memory management, tool usage, workflow orchestration, and MCP integration — applied in TRACE and aligned with Bedrock AgentCore & Strands Agents."
+    },
+    "skill:computer-vision": {
+      "type": "skill",
+      "title": "Computer Vision",
+      "description": "Image classification and visual context extraction using CNN/EfficientNet architectures and managed vision pipelines (Amazon Rekognition)."
+    },
+    "skill:nlp-speech-ai": {
+      "type": "skill",
+      "title": "NLP & Speech AI",
+      "description": "Natural Language Processing, Speech-to-Text (STT), Text-to-Speech (TTS), and multilingual pipelines (Whisper, Amazon Comprehend, Lex, Transcribe, Polly)."
+    },
+    "skill:machine-learning": {
+      "type": "skill",
+      "title": "Machine Learning & Forecasting",
+      "description": "Supervised (Regression, Classification), Unsupervised (Clustering), and Reinforcement Learning on tabular and time-series data — managing bias-variance and metrics (Accuracy, Precision, Recall, F1, RMSE, AUC-ROC)."
+    },
+    "skill:fine-tuning-eval": {
+      "type": "skill",
+      "title": "Model Fine-Tuning & Evaluation",
+      "description": "Model selection (cost, modality, latency, context window), Fine-Tuning, Continued Pre-Training, HITL evaluation, benchmark datasets, and ROUGE, BLEU, and BERTScore metrics."
+    },
+    "skill:mlops-inference": {
+      "type": "skill",
+      "title": "MLOps & Inference Architecture",
+      "description": "End-to-end ML lifecycle (data collection, feature engineering, training, deployment, monitoring, retraining) across Batch, Real-Time, Asynchronous, and Serverless inference."
+    },
+    "skill:responsible-ai": {
+      "type": "skill",
+      "title": "Responsible AI & Governance",
+      "description": "Fairness, bias mitigation, explainability, robustness, human oversight, PII/data leakage prevention, data lineage & cataloging, and AWS Shared Responsibility governance (IAM, KMS, CloudWatch, CloudTrail)."
+    },
+    "skill:amazon-bedrock": {
+      "type": "skill",
+      "title": "Amazon Bedrock",
+      "description": "AWS managed platform for Foundation Models, Knowledge Bases (RAG), Amazon Bedrock Guardrails, and Amazon Bedrock AgentCore — validated by AWS Certified AI Practitioner."
+    },
+    "skill:amazon-sagemaker": {
+      "type": "skill",
+      "title": "Amazon SageMaker AI",
+      "description": "AWS end-to-end ML platform for training, tuning, and inference deployment alongside Amazon SageMaker Clarify (bias & explainability) and SageMaker Model Cards — validated by AWS Certified AI Practitioner."
+    },
+    "skill:aws-ai-services": {
+      "type": "skill",
+      "title": "AWS Managed AI Services",
+      "description": "Purpose-built AWS AI services and developer tooling covered by AWS Certified AI Practitioner: Amazon Rekognition, Comprehend, Lex, Transcribe, Polly, Strands Agents, Kiro, and Amazon Quick."
     },
 
     "hobby:oss-contrib": {
@@ -228,6 +323,64 @@
     { "from": "project:trace",                "type": "uses",         "to": "skill:oss" },
     { "from": "project:trace",                "type": "uses",         "to": "skill:pytorch" },
     { "from": "project:trace",                "type": "uses",         "to": "skill:sqlite" },
-    { "from": "project:workspacetreemaker",   "type": "uses",         "to": "skill:linux" }
+    { "from": "project:workspacetreemaker",   "type": "uses",         "to": "skill:linux" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "domain:ai-ml-fundamentals" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "domain:genai-fundamentals" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "domain:fm-applications" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "domain:responsible-ai" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "domain:ai-security-governance" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:generative-ai" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:prompt-engineering" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:agentic-ai" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:computer-vision" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:nlp-speech-ai" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:machine-learning" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:fine-tuning-eval" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:mlops-inference" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:responsible-ai" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:rag" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:llm" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:mcp" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:amazon-bedrock" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:amazon-sagemaker" },
+    { "from": "cert:aws-aif",                 "type": "validates",    "to": "skill:aws-ai-services" },
+    { "from": "domain:ai-ml-fundamentals",    "type": "covers",       "to": "skill:machine-learning" },
+    { "from": "domain:ai-ml-fundamentals",    "type": "covers",       "to": "skill:computer-vision" },
+    { "from": "domain:ai-ml-fundamentals",    "type": "covers",       "to": "skill:nlp-speech-ai" },
+    { "from": "domain:ai-ml-fundamentals",    "type": "covers",       "to": "skill:mlops-inference" },
+    { "from": "domain:ai-ml-fundamentals",    "type": "covers",       "to": "skill:amazon-sagemaker" },
+    { "from": "domain:ai-ml-fundamentals",    "type": "covers",       "to": "skill:aws-ai-services" },
+    { "from": "domain:genai-fundamentals",    "type": "covers",       "to": "skill:generative-ai" },
+    { "from": "domain:genai-fundamentals",    "type": "covers",       "to": "skill:agentic-ai" },
+    { "from": "domain:genai-fundamentals",    "type": "covers",       "to": "skill:llm" },
+    { "from": "domain:genai-fundamentals",    "type": "covers",       "to": "skill:mcp" },
+    { "from": "domain:genai-fundamentals",    "type": "covers",       "to": "skill:amazon-bedrock" },
+    { "from": "domain:fm-applications",       "type": "covers",       "to": "skill:prompt-engineering" },
+    { "from": "domain:fm-applications",       "type": "covers",       "to": "skill:rag" },
+    { "from": "domain:fm-applications",       "type": "covers",       "to": "skill:fine-tuning-eval" },
+    { "from": "domain:fm-applications",       "type": "covers",       "to": "skill:amazon-bedrock" },
+    { "from": "domain:responsible-ai",        "type": "covers",       "to": "skill:responsible-ai" },
+    { "from": "domain:responsible-ai",        "type": "covers",       "to": "skill:amazon-sagemaker" },
+    { "from": "domain:ai-security-governance","type": "covers",       "to": "skill:responsible-ai" },
+    { "from": "domain:ai-security-governance","type": "covers",       "to": "skill:cloud-arch" },
+    { "from": "domain:ai-security-governance","type": "covers",       "to": "skill:amazon-bedrock" },
+    { "from": "project:multilangtranscriber", "type": "applies",      "to": "cert:aws-aif" },
+    { "from": "project:trace",                "type": "applies",      "to": "cert:aws-aif" },
+    { "from": "project:medcare-ai",           "type": "applies",      "to": "cert:aws-aif" },
+    { "from": "project:galleryclassifier",    "type": "applies",      "to": "cert:aws-aif" },
+    { "from": "project:multilangtranscriber", "type": "uses",         "to": "skill:generative-ai" },
+    { "from": "project:multilangtranscriber", "type": "uses",         "to": "skill:prompt-engineering" },
+    { "from": "project:multilangtranscriber", "type": "uses",         "to": "skill:computer-vision" },
+    { "from": "project:multilangtranscriber", "type": "uses",         "to": "skill:nlp-speech-ai" },
+    { "from": "project:trace",                "type": "uses",         "to": "skill:generative-ai" },
+    { "from": "project:trace",                "type": "uses",         "to": "skill:prompt-engineering" },
+    { "from": "project:trace",                "type": "uses",         "to": "skill:agentic-ai" },
+    { "from": "project:trace",                "type": "uses",         "to": "skill:responsible-ai" },
+    { "from": "project:medcare-ai",           "type": "uses",         "to": "skill:machine-learning" },
+    { "from": "project:medcare-ai",           "type": "uses",         "to": "skill:mlops-inference" },
+    { "from": "project:medcare-ai",           "type": "uses",         "to": "skill:responsible-ai" },
+    { "from": "project:galleryclassifier",    "type": "uses",         "to": "skill:computer-vision" },
+    { "from": "project:galleryclassifier",    "type": "uses",         "to": "skill:fine-tuning-eval" },
+    { "from": "project:galleryclassifier",    "type": "uses",         "to": "skill:mlops-inference" }
   ]
 }

@@ -78,6 +78,12 @@
       "issuer": "Amazon Web Services",
       "year": "2024",
       "verify_url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/69df09101a284277a22a1b1a4bc3626c"
+    },
+    {
+      "name": "AWS Certified AI Practitioner",
+      "issuer": "Amazon Web Services",
+      "year": "2026",
+      "verify_url": "https://cp.certmetrics.com/amazon/en/public/verify/credential/56d7a22ab4fc46c0b3155e9affde9980"
     }
   ],
   "extras": [

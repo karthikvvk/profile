@@ -96,7 +96,7 @@ Static personal portfolio website for **Karthik Venkatasubramanian**, a backend/
 {
   "entities": {
     "<id>": {
-      "type": "project | skill | certification | hobby",
+      "type": "project | skill | certification | domain | hobby",
       "title": "string",
       "ref": "string",      // optional — cross-referenced to projects.json names for popup wiring
       "description": "string",
@@ -104,7 +104,7 @@ Static personal portfolio website for **Karthik Venkatasubramanian**, a backend/
     }
   },
   "relations": [
-    { "from": "<entity-id>", "type": "uses | applies | validates | demonstrates | motivated", "to": "<entity-id>" }
+    { "from": "<entity-id>", "type": "uses | applies | validates | covers | demonstrates | motivated", "to": "<entity-id>" }
   ]
 }
 ```
@@ -123,9 +123,11 @@ Static personal portfolio website for **Karthik Venkatasubramanian**, a backend/
 | sndcpy               | OSS Contribution (GUI + wireless audio)         | karthikvvk/sndcpy                             |
 | okular               | OSS Contribution (KDE async printing)           | karthikvvk/okular                             |
 
-### Certificates (1)
+### Certificates (2)
 - **AWS Certified Cloud Architect – Practitioner** · Amazon Web Services · 2024
-- Verify: `cp.certmetrics.com/amazon/…/69df09101a284277a22a1b1a4bc3626c`
+  - Verify: `cp.certmetrics.com/amazon/…/69df09101a284277a22a1b1a4bc3626c`
+- **AWS Certified AI Practitioner** · Amazon Web Services · 2026
+  - Verify: `cp.certmetrics.com/amazon/…/56d7a22ab4fc46c0b3155e9affde9980`
 
 ### Skills (13 — sourced from graph.json, type=`skill`, rendered alphabetically)
 Cloud Architecture, FastAPI, Flask, Flutter, LLM Integration, Linux Systems,

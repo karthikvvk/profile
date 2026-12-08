@@ -52,6 +52,7 @@ function formatRelationType(type, direction) {
     uses:         { forward: 'uses',             backward: 'used in' },
     applies:      { forward: 'applies',           backward: 'applied in' },
     validates:    { forward: 'validates',         backward: 'validated by' },
+    covers:       { forward: 'covers',            backward: 'covered in' },
     demonstrates: { forward: 'demonstrates',      backward: 'demonstrated by' },
     motivated:    { forward: 'motivated',         backward: 'motivated' },
   };

@@ -14,10 +14,11 @@
 
   // ── Colour tokens per entity type ───────────────────────────
   const TYPE_META = {
-    project:       { label: 'PROJECT',       accent: 'var(--amber)',   icon: '◉' },
-    certification: { label: 'CERTIFICATION', accent: 'var(--signal)',  icon: '◈' },
-    skill:         { label: 'SKILL',         accent: '#7C9EF8',        icon: '◆' },
-    hobby:         { label: 'HOBBY',         accent: '#B47FEB',        icon: '◇' },
+    project:       { label: 'PROJECT',       accent: 'var(--amber)',      icon: '◉' },
+    certification: { label: 'CERTIFICATION', accent: 'var(--signal)',     icon: '◈' },
+    domain:        { label: 'DOMAIN',        accent: 'var(--signal-dim)', icon: '◎' },
+    skill:         { label: 'SKILL',         accent: '#7C9EF8',           icon: '◆' },
+    hobby:         { label: 'HOBBY',         accent: '#B47FEB',           icon: '◇' },
   };
 
   // ── Overlay DOM bootstrap (called once on DOMContentLoaded) ──
